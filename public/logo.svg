@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 48">
+  <defs>
+    <linearGradient id="markGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7C4DFF"/>
+      <stop offset="55%" stop-color="#B24DFF"/>
+      <stop offset="100%" stop-color="#FF7A45"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="4" width="40" height="40" rx="12" fill="url(#markGrad)"/>
+  <text x="9" y="33" font-family="Georgia, 'Times New Roman', serif" font-size="23" font-weight="700" fill="#ffffff">E</text>
+  <circle cx="29" cy="14" r="3.4" fill="#ffffff"/>
+  <text x="52" y="32" font-family="Poppins, sans-serif" font-size="23" font-weight="700" fill="#F6F3FF">Extroverts</text>
+</svg>

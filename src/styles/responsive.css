@@ -1,0 +1,31 @@
+/* Cross-cutting responsive tweaks that apply across pages, on top of the
+   per-page breakpoints already defined in landing.css / terms.css / signup.css */
+
+@media (max-width: 380px) {
+  .wizard-card {
+    padding: var(--space-5) var(--space-3);
+    border-radius: var(--radius-md);
+  }
+  .wizard-heading {
+    font-size: 1.3rem;
+  }
+  .otp-box {
+    width: 38px;
+    height: 46px;
+    font-size: 1.1rem;
+  }
+  .otp-row {
+    gap: 6px;
+  }
+}
+
+@media (min-width: 1440px) {
+  .container {
+    max-width: 1280px;
+  }
+}
+
+/* Ensure no accidental horizontal scroll on very narrow devices */
+html, body {
+  overflow-x: hidden;
+}
